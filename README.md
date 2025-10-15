@@ -1,6 +1,10 @@
  
 <img width="227" height="588" alt="image" src="https://github.com/user-attachments/assets/8f8b00e1-a967-44b5-aa4d-191b0cf66f7b" />
 
+hibernate.cgf.xml :
+<img width="849" height="497" alt="image" src="https://github.com/user-attachments/assets/a46acf4e-c1f4-4504-9d42-7c8d97339636" />
+
+
 Exercice 1:
 
 <img width="699" height="550" alt="image" src="https://github.com/user-attachments/assets/55d77a64-9770-40b2-8c27-24c7258a4d18" />
