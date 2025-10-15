@@ -2,6 +2,7 @@
 <img width="227" height="588" alt="image" src="https://github.com/user-attachments/assets/8f8b00e1-a967-44b5-aa4d-191b0cf66f7b" />
 
 Exercice 1:
+
 <img width="699" height="550" alt="image" src="https://github.com/user-attachments/assets/55d77a64-9770-40b2-8c27-24c7258a4d18" />
 <img width="567" height="513" alt="image" src="https://github.com/user-attachments/assets/935ae339-d826-45bb-8837-d081b2182aa3" />
 <img width="435" height="561" alt="image" src="https://github.com/user-attachments/assets/47e07b11-c135-4aba-8843-629b3511093c" />
